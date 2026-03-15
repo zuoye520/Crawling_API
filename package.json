@@ -1,0 +1,25 @@
+{
+  "name": "api-reverse-engineer",
+  "version": "2.0.0",
+  "description": "Automated website API & WebSocket reverse engineering tool with AI-powered analysis",
+  "main": "src/cli.js",
+  "bin": {
+    "api-re": "src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "analyze": "node src/cli.js",
+    "install-browser": "npx playwright install chromium"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "chalk": "^4.1.2",
+    "commander": "^13.1.0",
+    "dotenv": "^16.4.7",
+    "openai": "^4.82.0",
+    "ora": "^5.4.1",
+    "playwright": "^1.50.0"
+  },
+  "author": "",
+  "license": "ISC"
+}

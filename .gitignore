@@ -1,0 +1,5 @@
+node_modules/
+output/
+.env
+*.log
+chrome-wallet-profile/
